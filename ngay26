@@ -1,0 +1,9 @@
+import matplotlib.pyplot as plt
+
+pin = [80, 65, 50, 35]
+ngay = ["Hôm kia", "hôm qua", "hôm nay", "ngày mai (đoán)"]
+
+plt.bar(ngay, pin, color=["green", "orange", "red", "gray"])
+plt.title("pin xe điện - ngày 26")
+plt.ylabel("pin còn lại %")
+plt.show()
