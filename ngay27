@@ -1,0 +1,18 @@
+import matplotlib.pyplot as plt
+
+pin = [80, 65, 50]
+ngay = ["hôm kia", "hôm qua", "hôm nay"]
+
+tut = pin[0] - pin[1]
+du_doan = pin[-1]
+
+print("mối ngày tụt:", tut)
+print("ngày mai đoán còn:", du_doan)
+
+pin.append(du_doan)
+ngay.append("ngày mai (máy đoán)")
+
+plt.bar(ngay, pin, color=["green", "orange", "red", "gray"])
+plt.title("pin xe điện - ngày 27")
+plt.ylabel("pin còn lại %")
+plt.show()
