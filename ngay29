@@ -1,0 +1,24 @@
+import matplotlib.pyplot as plt
+pin = [85, 60, 50]
+ngay = ["hôm kia", "hôm qua", "hôm nay"]
+tut = pin[0] - pin[1]
+
+for i in range(3):
+    du_doan = pin[-1] - tut
+    pin.append(du_doan)
+    ngay.append(f"ngày + {i+1}")
+
+print("pin các ngày :", pin)
+
+pin_cuoi = pin[-1]
+print("pin ngày cuối:", pin_cuoi)
+
+if pin_cuoi < 20:
+   print("cảnh báo sắp hết pin")
+else :
+  print("pin còn")
+
+plt.bar(ngay, pin, color=["green", "orange", "red", "gray", "gray", "red"])
+plt.title("pin ngày 29")
+plt.ylabel("pin còn lại")
+plt.show()
